@@ -185,7 +185,7 @@ footer a:hover { color: var(--gold); }
 .press h1 { margin-top: 0.25rem; }
 .facts { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.5rem; margin: 1.5rem 0 2.5rem; }
 .facts dt { font-weight: 700; color: var(--navy); }
-.facts dd { margin: 0; }
+.facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
 .files { list-style: none; padding: 0; margin: 1rem 0 2rem; display: grid; gap: 0.5rem; }
 .shots { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); margin: 1rem 0 2.5rem; }
 .shots a { text-decoration: none; color: var(--muted); font-size: 0.9rem; }
